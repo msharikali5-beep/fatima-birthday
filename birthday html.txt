@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Fatima ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: #4a0c2a;
+    overflow-x: hidden;
+}
+
+/* Heading */
+h1 {
+    margin-top: 20px;
+    font-size: 2.5em;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+/* Tree */
+.tree-container {
+    position: relative;
+    margin: 30px auto;
+    width: 260px;
+    height: 360px;
+}
+
+.trunk {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 35px;
+    height: 110px;
+    background: #6b3e26;
+    border-radius: 10px;
+}
+
+.leaves {
+    position: absolute;
+    bottom: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 260px;
+    height: 230px;
+}
+
+/* Heart shape */
+.heart {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    background: red;
+    transform: rotate(45deg);
+    animation: float 3.5s infinite ease-in-out;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    background: inherit;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -11px;
+    left: 0;
+}
+
+.heart::after {
+    left: -11px;
+    top: 0;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0) rotate(45deg); }
+    50% { transform: translateY(-10px) rotate(45deg); }
+}
+
+/* Wishes box */
+.wishes {
+    max-width: 90%;
+    margin: 25px auto;
+    background: rgba(255,255,255,0.75);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.wishes p {
+    font-size: 1.05em;
+    line-height: 1.7;
+}
+
+/* Falling hearts */
+.falling-heart {
+    position: fixed;
+    top: -30px;
+    font-size: 20px;
+    animation: fall linear forwards;
+    color: red;
+    pointer-events: none;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+footer {
+    margin: 20px 0;
+    font-size: 0.9em;
+    color: #6a1b3f;
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+    h1 { font-size: 2em; }
+    h2 { font-size: 1.3em; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+</audio>
+
+<h1>🎂 Happy Birthday</h1>
+<h2>💖 My Love, Fatima 💖</h2>
+
+<div class="tree-container">
+    <div class="leaves">
+        <div class="heart" style="top:20px; left:120px; background:#ff1744;"></div>
+        <div class="heart" style="top:60px; left:50px; background:#ff9100;"></div>
+        <div class="heart" style="top:60px; left:180px; background:#f50057;"></div>
+        <div class="heart" style="top:100px; left:20px; background:#d500f9;"></div>
+        <div class="heart" style="top:100px; left:210px; background:#00b0ff;"></div>
+        <div class="heart" style="top:150px; left:80px; background:#00e676;"></div>
+        <div class="heart" style="top:150px; left:150px; background:#ff5252;"></div>
+        <div class="heart" style="top:190px; left:50px; background:#ffab00;"></div>
+        <div class="heart" style="top:190px; left:190px; background:#7c4dff;"></div>
+    </div>
+    <div class="trunk"></div>
+</div>
+
+<div class="wishes">
+    <p>🌹 Happy Birthday to my beautiful wife Fatima.</p>
+    <p>❤️ You are the reason my life is filled with love.</p>
+    <p>🌸 Every heartbeat of mine whispers your name.</p>
+    <p>💖 Thank you for being my peace, my strength, and my happiness.</p>
+    <p>🎉 May Allah bless you with health, joy, and endless smiles.</p>
+    <p>🌈 Your presence turns ordinary moments into precious memories.</p>
+    <p>💫 I am grateful to you for coming in my life.</p>
+    <p>🎂 May your life be as beautiful as your heart.</p>
+    <p>🌷 I promise to love you more with each passing day.</p>
+    <p>💕 Happy Birthday, Fatima — my forever love.</p>
+</div>
+
+<footer>
+    Made with infinite ❤️ just for Fatima
+</footer>
+
+<script>
+function createFallingHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("falling-heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createFallingHeart, 300);
+</script>
+
+</body>
+</html>
